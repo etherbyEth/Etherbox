@@ -1,0 +1,31 @@
+{
+  "name": "etherbox-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for Etherbox — crypto boxes for token gifting, rewards and airdrops.",
+  "license": "MIT",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "clean": "hardhat clean",
+    "deploy": "hardhat run scripts/deploy.ts",
+    "create-box": "hardhat run scripts/createBox.ts"
+  },
+  "keywords": [
+    "etherbox",
+    "solidity",
+    "hardhat",
+    "airdrop",
+    "web3",
+    "token-distribution",
+    "crypto-gifts"
+  ],
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "hardhat": "^2.26.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0"
+  }
+}
