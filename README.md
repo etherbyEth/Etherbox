@@ -4,6 +4,14 @@
 
 Etherbox is a smart contract protocol for distributing tokens through unique “boxes” — claimable allocations that can be shared with anyone via a simple ID.
 
+<p align="center">
+  <img src="./public/banner.png" alt="Etherbox Banner" width="100%" />
+</p>
+
+<p align="center">
+  <b>Create. Share. Claim.</b>
+</p>
+
 ---
 
 ## ✨ Overview
