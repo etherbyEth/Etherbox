@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="https://img.shields.io/badge/tests-passing-22c55e?style=flat-square" />
+  <img src="https://img.shields.io/badge/solidity-0.8.24-111827?style=flat-square&logo=solidity" />
+  <img src="https://img.shields.io/badge/license-MIT-2563eb?style=flat-square" />
+</p>
+
 # 🧊 Etherbox
 
 **Create. Share. Claim.**
@@ -6,11 +12,6 @@ Etherbox is a smart contract protocol for distributing tokens through unique “
 
 <p align="center">
   <img src="./public/etherbox.png" alt="Etherbox Banner" width="100%" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/tests-passing-22c55e?style=flat-square" />
-  <img src="https://img.shields.io/badge/solidity-0.8.24-111827?style=flat-square&logo=solidity" />
-  <img src="https://img.shields.io/badge/license-MIT-2563eb?style=flat-square" />
 </p>
 
 ---
